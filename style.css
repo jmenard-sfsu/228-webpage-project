@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8D7;
+}
+
+h1 {
+    font-family: 'Squada One', sans-serif;
+    font-size: 60pt;
+    color: #FFF8D7;
+}
+
+h2 {
+    font-family: 'Squada One', sans-serif;
+    font-size: 36pt;
+    color: #FFF8D7;
+    justify-content: center;
+}
+
+h3 {
+    font-family: 'Squada One', sans-serif;
+    font-size: 24pt;
+    color: #211a15;
+}
+
+p {
+    font-family: "Arial Narrow", Arial, sans-serif;
+    font-size: 14pt;
+    color: #211a15;
+}
+
+a {
+    font-family: 'Squada One', sans-serif;
+    font-size: 36pt;
+    color: #FFF8D7;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #00461e;
+    padding-left: 40px;
+    padding-right: 40px;
+    height: 150px;
+}
+
+
+#splash {
+    background-image: url(/img/interior.jpg);
+    background-size: cover;
+    height: 800px;
+    align-content: center;
+    text-align: center;
+}
+
+button {
+    font-family: 'Squada One', sans-serif;
+    font-size: 24pt;
+    color: #FFF8D7;
+    background-color: #90ad87;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    margin: 100px;
+    text-align: center;
+}
+
+#gridimage {
+    height: 800px;
+    width: 100%;
+    object-fit: cover;
+}
+
+#inlineimage {
+    width: 75%;
+}
+
+#aboutpage {
+    text-align: center;
+    margin: auto;
+}
+
+#aboutpage h2 {
+    color: #211a15; 
+}
+
+footer {
+    width: 100%;
+    background-color: #00461e;
+    padding: 50px;
+    height: 150px;
+    margin-top: 50px;;
+}
+
+footer p {
+    color: #FFF8D7;
+    font-size: 14pt;
+}
